@@ -1,0 +1,10 @@
+#Topics Covered: SQL & Database 
+                -->Relational Database Concepts : Tables, relationships, normalization (1NF–3NF); when to use RDBMS
+                -->CRUD Operations : CREATE, INSERT, UPDATE, DELETE; SELECT with WHERE, IN, BETWEEN, LIKE
+                -->Joins & Aggregations : INNER, LEFT, RIGHT, FULL joins; GROUP BY, HAVING; COUNT, SUM, AVG
+                -->Views, Indexing & Contraints : Index types; Views; foreign keys, unique, check constraints; cascading
+                -->Transactions : COMMIT, ROLLBACK; ACID properties; isolation levels awareness
+
+#Task: Day11:->Revise normalization concepts and RDBMS.
+       Day12:->Practice CRUD Operations and Covered SQL topics.
+       Day13:-> Get familiar with joins,Aggregations,Views and remaining topics.
