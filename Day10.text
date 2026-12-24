@@ -1,0 +1,6 @@
+#Topics Covered: --> Build Tools, IDE & Debugging
+                 --> Maven : Project structure; POM; dependencies; lifecycle; profiles
+                 -->IDE & Debugging : Breakpoints, conditional breakpoints, logpoints;
+                  step in/out/over; watch variables; call stacks; hot code replace
+
+#Task: Get familiar with  the covered topics.
